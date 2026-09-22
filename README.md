@@ -15,6 +15,20 @@
 
 ---
 
+### 🆕 New: [Data Make Sins](https://github.com/CS42org/data-make-sins)
+**Seven ways numbers fool people.** Short posts, real news cases, pandas notebooks and animated figures, in simple English.
+
+<p align="center">
+  <a href="https://cs42org.github.io/data-make-sins/"><img src="https://raw.githubusercontent.com/CS42org/data-make-sins/main/figures/01_bombers.gif" width="600" alt="Survivorship bias: the bombers that came back"/></a>
+</p>
+<p align="center">
+  <a href="https://cs42org.github.io/data-make-sins/"><b>Open the animated page</b></a> ·
+  <a href="https://github.com/CS42org/data-make-sins">Browse the repo</a> ·
+  <a href="https://github.com/CS42org/data-make-sins/blob/main/notebooks/00_start_here.ipynb">Start with the notebooks</a>
+</p>
+
+---
+
 ### ✨ Mission
 **Empowering innovation through knowledge sharing.** We share hands-on projects and learning resources in AI, ML, and Computer Science — rooted in the *Build → Measure → Learn* loop.
 
@@ -44,21 +58,36 @@
 ---
 
 ### 🚀 Featured Repositories
-Ordered from first steps to advanced. Every repo has a README with setup steps, run commands, and learning goals.
+Grouped by track, ordered from first steps to advanced inside each track. Every repo has a README with setup steps, run commands, and learning goals.
 
+#### 📊 Data literacy
 | Level | Repo | What it teaches |
 |-------|------|-----------------|
-| 🟢 Beginner | [opencv-center-pixel](https://github.com/CS42org/opencv-center-pixel) | First OpenCV lab: read the center pixel's BGR value from your webcam |
+| 🟢 Beginner | [data-make-sins](https://github.com/CS42org/data-make-sins) | Seven common data mistakes with real news cases, pandas notebooks and animated figures |
+| 🟢 Beginner | [colours-dataset](https://github.com/CS42org/colours-dataset) | Tiny two feature CSV dataset for first classification exercises (KNN, Decision Tree) |
+
+#### 🌳 Machine learning
+| Level | Repo | What it teaches |
+|-------|------|-----------------|
 | 🟢 Beginner | [flowers-decision-tree](https://github.com/CS42org/flowers-decision-tree) | First supervised learning project: Decision Tree on a small flower dataset |
 | 🟢 Beginner | [decision-tree-g10](https://github.com/CS42org/decision-tree-g10) | Classroom (Unit 9) version of the flower Decision Tree with the original activity pack |
 | 🟢 Beginner | [location-decision-tree](https://github.com/CS42org/location-decision-tree) | Decision Tree on tabular business data: will a shop location succeed? |
+| 🔴 Advanced | [ml-models-comparison](https://github.com/CS42org/ml-models-comparison) | Benchmark KNN, DT, RF, MLP, XGBoost, and CNN on one task: accuracy vs training time |
+
+#### 🖼 Computer vision and deep learning
+| Level | Repo | What it teaches |
+|-------|------|-----------------|
+| 🟢 Beginner | [opencv-center-pixel](https://github.com/CS42org/opencv-center-pixel) | First OpenCV lab: read the center pixel's BGR value from your webcam |
 | 🟡 Intermediate | [teachable-machine-local](https://github.com/CS42org/teachable-machine-local) | Run a Google Teachable Machine model locally in Python with Keras and OpenCV |
 | 🟡 Intermediate | [opencv-lab-activity](https://github.com/CS42org/opencv-lab-activity) | Train a small CNN on your own image folders and classify through a Tkinter GUI |
 | 🟡 Intermediate | [image-classifier-gui](https://github.com/CS42org/image-classifier-gui) | Desktop app to train, test, and save Keras image classifiers with a live accuracy plot |
-| 🟡 Intermediate | [nature-sounds](https://github.com/CS42org/nature-sounds) | Tkinter + pygame ambient sound mixer (rain, birds, campfire…) |
 | 🔴 Advanced | [cnn-image-classification](https://github.com/CS42org/cnn-image-classification) | End to end traffic sign classifier with train / predict / GUI modes |
-| 🔴 Advanced | [ml-models-comparison](https://github.com/CS42org/ml-models-comparison) | Benchmark KNN, DT, RF, MLP, XGBoost, and CNN on one task: accuracy vs training time |
 | 🔴 Advanced | [grad-cam-visualization](https://github.com/CS42org/grad-cam-visualization) | Explainable AI: visualize what a CNN looks at with Grad-CAM |
+
+#### 🧰 Apps
+| Level | Repo | What it is |
+|-------|------|------------|
+| 🟡 Intermediate | [nature-sounds](https://github.com/CS42org/nature-sounds) | Tkinter + pygame ambient sound mixer (rain, birds, campfire…) |
 
 **Reference forks:** [Keras-GAN](https://github.com/CS42org/Keras-GAN) · [yolov10](https://github.com/CS42org/yolov10)
 
