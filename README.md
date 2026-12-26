@@ -17,7 +17,7 @@
 
 ## Use something
 
-| | |
+| What | About it |
 |---|---|
 | **[iPhone apps](https://cs42.org/apps/)** | Nine native apps on the App Store, private by default. |
 | **[Windows apps](https://cs42.org/apps/windows/)** | SysPilot clears temp files and shows what runs on your PC. Right Click Menu Manager tidies the right click menu. [Source code](https://github.com/CS42org/F-Microsoft) |
