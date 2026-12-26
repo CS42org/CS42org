@@ -21,15 +21,15 @@
 <h2 align="center">Nine apps for iPhone</h2>
 
 <p align="center">
-  <a href="https://cs42.org/apps/sukoon/"><img src="assets/apps/sukoon.png" width="62" height="62" title="Sukoon" alt="Sukoon: nature sounds and breathing"></a>
-  <a href="https://cs42.org/apps/punchtrack/"><img src="assets/apps/punchtrack.png" width="62" height="62" title="PunchTrack" alt="PunchTrack: a camera punch counter"></a>
-  <a href="https://cs42.org/apps/geoquiz/"><img src="assets/apps/geoquiz.png" width="62" height="62" title="GeoQuiz" alt="GeoQuiz: maps, flags and capitals"></a>
-  <a href="https://cs42.org/apps/photosweep/"><img src="assets/apps/photosweep.png" width="62" height="62" title="PhotoSweep" alt="PhotoSweep: clear out large photos and duplicates"></a>
-  <a href="https://cs42.org/apps/pixelthat/"><img src="assets/apps/pixelthat.png" width="62" height="62" title="PixelThat" alt="PixelThat: photos into pixel art"></a>
-  <a href="https://cs42.org/apps/42pdfeditor/"><img src="assets/apps/42pdfeditor.png" width="62" height="62" title="42 PDF Editor" alt="42 PDF Editor: fill, sign and mark up PDFs"></a>
-  <a href="https://cs42.org/apps/lamma/"><img src="assets/apps/lamma.png" width="62" height="62" title="Lamma" alt="Lamma: a card game for the family"></a>
-  <a href="https://cs42.org/apps/quranwords/"><img src="assets/apps/quranwords.png" width="62" height="62" title="Quran Words" alt="Quran Words: a vocabulary quiz in Arabic"></a>
-  <a href="https://cs42.org/apps/42editor/"><img src="assets/apps/42editor.png" width="62" height="62" title="42 Editor" alt="42 Editor: a code and text editor"></a>
+  <a href="https://cs42.org/apps/sukoon/"><img src="assets/apps/sukoon.png" width="55" height="55" title="Sukoon" alt="Sukoon: nature sounds and breathing"></a>
+  <a href="https://cs42.org/apps/punchtrack/"><img src="assets/apps/punchtrack.png" width="55" height="55" title="PunchTrack" alt="PunchTrack: a camera punch counter"></a>
+  <a href="https://cs42.org/apps/geoquiz/"><img src="assets/apps/geoquiz.png" width="55" height="55" title="GeoQuiz" alt="GeoQuiz: maps, flags and capitals"></a>
+  <a href="https://cs42.org/apps/photosweep/"><img src="assets/apps/photosweep.png" width="55" height="55" title="PhotoSweep" alt="PhotoSweep: clear out large photos and duplicates"></a>
+  <a href="https://cs42.org/apps/pixelthat/"><img src="assets/apps/pixelthat.png" width="55" height="55" title="PixelThat" alt="PixelThat: photos into pixel art"></a>
+  <a href="https://cs42.org/apps/42pdfeditor/"><img src="assets/apps/42pdfeditor.png" width="55" height="55" title="42 PDF Editor" alt="42 PDF Editor: fill, sign and mark up PDFs"></a>
+  <a href="https://cs42.org/apps/lamma/"><img src="assets/apps/lamma.png" width="55" height="55" title="Lamma" alt="Lamma: a card game for the family"></a>
+  <a href="https://cs42.org/apps/quranwords/"><img src="assets/apps/quranwords.png" width="55" height="55" title="Quran Words" alt="Quran Words: a vocabulary quiz in Arabic"></a>
+  <a href="https://cs42.org/apps/42editor/"><img src="assets/apps/42editor.png" width="55" height="55" title="42 Editor" alt="42 Editor: a code and text editor"></a>
 </p>
 
 <p align="center">
